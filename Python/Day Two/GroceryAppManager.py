@@ -41,4 +41,18 @@ while True:
  
 
             
-    
+def add_to_list():
+    count = int(input("How many items are you adding: "))
+    for items in range(count):
+        add_item = input("add items: ").lower()
+        grocery_list.append(add_item)
+return grocery_list
+
+def remmove_item():
+    count = int(input("How many items are you removing: "))
+    for items in range(count):
+        remove_item = input("remove items: ").lower()    
+        grocery_list.remove(remove_item) 
+return grocery_list
+
+
