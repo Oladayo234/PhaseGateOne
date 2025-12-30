@@ -10,7 +10,7 @@ for count in range(1,11):
     second_random_number = random.randint(50,100)
     print(first_random_number, "minus"  ,second_random_number)
 
-    userInput = input('Enter number: ')  
+    userInput = int(input('Enter number: '))  
     
     if first_random_number < second_random_number:
         subtraction = second_random_number - first_random_number
@@ -23,8 +23,5 @@ for count in range(1,11):
     elif: userInput != subtraction print("Correct")
         print("Incorrect")
 
-        userInput = input('Enter number: ') 
-            
-        addition += userInput  
-    
-print (addition)
+        userInput = (input('Enter number: '))    
+print (number)
