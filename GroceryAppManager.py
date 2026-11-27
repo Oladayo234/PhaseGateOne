@@ -1,4 +1,3 @@
-import utils.session
 grocery_list = []
 while True:
 
